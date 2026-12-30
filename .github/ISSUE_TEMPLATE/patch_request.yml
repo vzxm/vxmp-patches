@@ -1,0 +1,72 @@
+name: 🧩 Patch request
+description: Request a new patch or new patched behavior for an app.
+title: "patch: "
+labels: ["patch-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        # vxmp Patches patch request
+
+        Use this for a **new patch** or **new patched behavior**. Bugs in existing patches go in the bug report template.
+
+        Search open and closed issues first. A request is not a guarantee it gets implemented.
+  - type: input
+    id: target-app
+    attributes:
+      label: Target app
+      description: Which app should the patch target? Name and package name if you know it.
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: App version
+      description: The exact version you want patched. Patches are version-specific.
+    validations:
+      required: true
+  - type: textarea
+    id: patch-description
+    attributes:
+      label: What should the patch do?
+      description: Be concrete. "Remove the subscription check on the export screen" beats "unlock premium".
+    validations:
+      required: true
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Use case
+      description: What are you trying to do that the unpatched app does not allow?
+    validations:
+      required: true
+  - type: dropdown
+    id: apk-source
+    attributes:
+      label: APK source
+      description: Where would the APK come from?
+      options:
+        - APKMirror
+        - Uptodown
+        - Play Store (split APK)
+        - GitHub (official)
+        - Not sure / no APK yet
+    validations:
+      required: false
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Screenshots, references to similar patches in other repos, anything that helps judge feasibility.
+    validations:
+      required: false
+  - type: checkboxes
+    id: acknowledgements
+    attributes:
+      label: Acknowledgements
+      options:
+        - label: I searched open and closed issues for the same request.
+          required: true
+        - label: I understand this request may not be implemented.
+          required: true
+        - label: This is a request for vxmp Patches, not for the original app developer.
+          required: true
