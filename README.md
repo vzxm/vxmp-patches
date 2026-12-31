@@ -1,4 +1,4 @@
-# 🧩 vxmp Patches
+# 🧩 vxmp patches
 
 > Custom patches for [Morphe](https://morphe.software), by [996drvg](https://github.com/vzxm).
 
@@ -70,4 +70,4 @@ Got patches for other apps? Host them in your own repo and link them, no need to
 
 ## 📜 License
 
-vxmp Patches are licensed under the [GNU General Public License v3.0](LICENSE), with the extra conditions in [NOTICE](NOTICE) under GPLv3 Section 7. Derivative works need their own distinct name and branding, and may not use the Morphe name or branding as their own.
+vxmp patches are licensed under the [GNU General Public License v3.0](LICENSE), with the extra conditions in [NOTICE](NOTICE) under GPLv3 Section 7. Derivative works need their own distinct name and branding, and may not use the Morphe name or branding as their own.

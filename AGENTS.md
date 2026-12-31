@@ -5,7 +5,7 @@ Context for AI agents working in this repo. Read this first, then
 
 ## What this is
 
-vxmp Patches: custom patches for [Morphe](https://morphe.software), by 996drvg.
+vxmp patches: custom patches for [Morphe](https://morphe.software), by 996drvg.
 Built from the official Morphe patches template. Not affiliated with the Morphe project.
 
 - GitHub: https://github.com/vzxm/vxmp-patches (source of truth, releases happen here)

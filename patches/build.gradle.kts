@@ -14,8 +14,8 @@ group = "app.vzxm"
 
 patches {
     about {
-        name = "vxmp Patches"
-        description = "Custom patches for use with Morphe"
+        name = "vxmp patches"
+        description = "video star, and not that kind. unless you want to be."
         source = "git@github.com:vzxm/vxmp-patches.git"
         author = "996drvg"
         contact = "https://github.com/vzxm"
