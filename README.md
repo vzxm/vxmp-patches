@@ -4,12 +4,26 @@
 
 ## About
 
-Patches for apps I actually use. Built from the [Morphe patches template](https://github.com/MorpheApp/morphe-patches-template). Not affiliated with the Morphe project.
+Patches for apps I actually use... mostly. Some are thrown in just for population. Built from the [Morphe patches template](https://github.com/MorpheApp/morphe-patches-template). Not affiliated with the official Morphe project; only relation is use in their [Morphe Manager](https://github.com/MorpheApp/morphe-manager), they are presumably unaware of these patches as a result.
+
+## Currently...
+
+Alight Motion.
 
 ## Up next
 
-**Alight Motion** is first, starting small: premium and no forced updates.
-More apps later, no specific order, nothing promised.
+Apps I plan on trying to patch. No specific order, nothing promised. May or may not be inpsired by [lustx patches](https://codeberg.org/10kx/lustx-patches).
+-# Note: if one of these is NOT able to be patched, I plan on adding it to a 'blacklist' list to show that I will not, and most likely never, attempt to patch it. However, just because *I* can't doesn't mean someone else better can't.
+
+- Adobe Premiere
+- Edits (by Instagram)
+- Keyflow
+- After Motion
+  > After Effects / Alight Motion rip-off? looks promising, we'll see when it comes the day for me to tempt it.
+- VN
+- Blurrr
+- VivaCut
+- Funimate
 
 ## Get started
 
