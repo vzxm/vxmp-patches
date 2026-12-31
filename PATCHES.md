@@ -1,6 +1,19 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0** (`main`) · **1 patch** across **0 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.1.0-dev.1** (`dev`) · **5 patches** across **1 app** · back to [README](README.md)
+
+---
+
+## Alight Motion (com.alightcreative.motion)
+
+**Supported versions:** `5.0.273.1028433`
+
+| Patch | Details |
+|---|---|
+| **Bypass license check** | Disables PairIP license verification, paywall, error dialogs, and trial shutdown. |
+| **Bypass signature check** | Stops PairIP from rejecting the re-signed APK. |
+| **Disable force update** | Stops the Bending Spoons force-update screen from blocking the app. |
+| **Disable startup lock** | Skips the PairIP startup program so the app opens directly. |
 
 ---
 

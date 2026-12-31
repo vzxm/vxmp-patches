@@ -56,11 +56,12 @@ Releases are automatic, see [docs/release-versioning.md](docs/release-versioning
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.0.0](https://github.com/vzxm/vxmp-patches/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**1 patch** across **0 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.1.0-dev.1](https://github.com/vzxm/vxmp-patches/releases/tag/v1.1.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**5 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
-| 1 | [**Universal**](PATCHES.md#universal) | 1 | — | — |
+| 1 | [**Alight Motion**](PATCHES.md#alight-motion-comalightcreativemotion) | 4 | `5.0.273.1028433` | [`com.alightcreative.motion`](https://play.google.com/store/apps/details?id=com.alightcreative.motion) |
+| 2 | [**Universal**](PATCHES.md#universal) | 1 | — | — |
 <!-- PATCHES_END -->
 
 ## Contributing
