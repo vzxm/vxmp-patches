@@ -1,4 +1,4 @@
-# 🧩 vxmp Patches
+# 🧩 vxmp patches
 
 > Custom patches for [Morphe](https://morphe.software), by [996drvg](https://github.com/vzxm).
 
@@ -56,11 +56,12 @@ Releases are automatic, see [docs/release-versioning.md](docs/release-versioning
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.0.0](https://github.com/vzxm/vxmp-patches/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**1 patch** across **0 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.1.0-dev.2](https://github.com/vzxm/vxmp-patches/releases/tag/v1.1.0-dev.2)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**6 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
-| 1 | [**Universal**](PATCHES.md#universal) | 1 | — | — |
+| 1 | [**Alight Motion**](PATCHES.md#alight-motion-comalightcreativemotion) | 5 | `5.0.273.1028433` | [`com.alightcreative.motion`](https://play.google.com/store/apps/details?id=com.alightcreative.motion) |
+| 2 | [**Universal**](PATCHES.md#universal) | 1 | — | — |
 <!-- PATCHES_END -->
 
 ## Contributing
@@ -69,4 +70,4 @@ Got patches for other apps? Host them in your own repo and link them, no need to
 
 ## 📜 License
 
-vxmp Patches are licensed under the [GNU General Public License v3.0](LICENSE), with the extra conditions in [NOTICE](NOTICE) under GPLv3 Section 7. Derivative works need their own distinct name and branding, and may not use the Morphe name or branding as their own.
+vxmp patches are licensed under the [GNU General Public License v3.0](LICENSE), with the extra conditions in [NOTICE](NOTICE) under GPLv3 Section 7. Derivative works need their own distinct name and branding, and may not use the Morphe name or branding as their own.

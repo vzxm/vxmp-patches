@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file. If you are not using semantic release, then on every release regenerate this file by running \"./gradlew generatePatchesList\" and commit patches-list.json with patches-bundle.json",
-  "version": "1.0.0",
+  "version": "1.1.0-dev.2",
   "patches": [
     {
       "name": "Allow screenshots",
@@ -8,6 +8,166 @@
       "default": false,
       "category": null,
       "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Block background checks",
+      "description": "Stops PairIP verification dispatched through SDK receivers and workers.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.alightcreative.motion",
+          "name": "Alight Motion",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": null,
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "5.0.273.1028433",
+              "versionCodes": {
+                "ARM64_V8A": 1028433,
+                "ARMEABI_V7A": 1028433,
+                "X86_64": 1028433,
+                "X86": 1028433
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Bypass license check",
+      "description": "Disables PairIP license verification, paywall, error dialogs, and trial shutdown.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.alightcreative.motion",
+          "name": "Alight Motion",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": null,
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "5.0.273.1028433",
+              "versionCodes": {
+                "ARM64_V8A": 1028433,
+                "ARMEABI_V7A": 1028433,
+                "X86_64": 1028433,
+                "X86": 1028433
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Bypass signature check",
+      "description": "Stops PairIP from rejecting the re-signed APK.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.alightcreative.motion",
+          "name": "Alight Motion",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": null,
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "5.0.273.1028433",
+              "versionCodes": {
+                "ARM64_V8A": 1028433,
+                "ARMEABI_V7A": 1028433,
+                "X86_64": 1028433,
+                "X86": 1028433
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Disable force update",
+      "description": "Stops the Bending Spoons force-update screen from blocking the app.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.alightcreative.motion",
+          "name": "Alight Motion",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": null,
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "5.0.273.1028433",
+              "versionCodes": {
+                "ARM64_V8A": 1028433,
+                "ARMEABI_V7A": 1028433,
+                "X86_64": 1028433,
+                "X86": 1028433
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Disable startup lock",
+      "description": "Skips the PairIP startup program so the app opens directly.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.alightcreative.motion",
+          "name": "Alight Motion",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": null,
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "5.0.273.1028433",
+              "versionCodes": {
+                "ARM64_V8A": 1028433,
+                "ARMEABI_V7A": 1028433,
+                "X86_64": 1028433,
+                "X86": 1028433
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
       "options": []
     }
   ]

@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        # vxmp Patches patch request
+        # vxmp patches patch request
 
         Use this for a **new patch** or **new patched behavior**. Bugs in existing patches go in the bug report template.
 
@@ -68,5 +68,5 @@ body:
           required: true
         - label: I understand this request may not be implemented.
           required: true
-        - label: This is a request for vxmp Patches, not for the original app developer.
+        - label: This is a request for vxmp patches, not for the original app developer.
           required: true
