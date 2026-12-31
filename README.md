@@ -8,7 +8,8 @@ Patches for apps I actually use. Built from the [Morphe patches template](https:
 
 ## Up next
 
-Apps I plan on trying to patch. No specific order, nothing promised.
+**Alight Motion** is first, starting small: premium and no forced updates.
+More apps later, no specific order, nothing promised.
 
 ## Get started
 

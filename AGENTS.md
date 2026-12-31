@@ -27,6 +27,11 @@ Built from the official Morphe patches template. Not affiliated with the Morphe 
   Morphe Manager. `main` has no patches yet.
 - PR #1 (`dev` to `main`) is open on purpose. **Do not merge it** until the owner
   says so. Merging cuts the first stable release.
+- First real target app: **Alight Motion** (`com.alightcreative.motion`), starting
+  small with premium and no forced updates. Reference: anxyis/anxy-patches
+  (GPL-3.0, locked to Alight 5.0.270, broken on newer). After Motion Z/X are
+  closed-source mods, feature checklist only. Target the current Alight release
+  unless the owner pins a version.
 
 ## Branch and release workflow
 
