@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-31T21:55:22",
-  "description": "## [1.1.0-dev.2](https://github.com/vzxm/vxmp-patches/compare/v1.1.0-dev.1...v1.1.0-dev.2) (2026-12-31)\n\n### ✨ New Features\n\n* block PairIP background verification dispatch in Alight Motion 5.0.273 ([e0bb36e](https://github.com/vzxm/vxmp-patches/commit/e0bb36e7bc5f76b516171aab43cee065c8f0d4d7))",
-  "download_url": "https://github.com/vzxm/vxmp-patches/releases/download/v1.1.0-dev.2/patches-1.1.0-dev.2.mpp",
+  "created_at": "2026-12-31T22:12:53",
+  "description": "## [1.1.0-dev.3](https://github.com/vzxm/vxmp-patches/compare/v1.1.0-dev.2...v1.1.0-dev.3) (2026-12-31)\n\n### 🐛 Bug Fixes\n\n* keep PairIP VM invoke runnable alive so encrypted string holders initialize ([7919c03](https://github.com/vzxm/vxmp-patches/commit/7919c03b42327d3ca103bc3acdf6945b826ff377))",
+  "download_url": "https://github.com/vzxm/vxmp-patches/releases/download/v1.1.0-dev.3/patches-1.1.0-dev.3.mpp",
   "signature_download_url": "",
-  "version": "1.1.0-dev.2"
+  "version": "1.1.0-dev.3"
 }
