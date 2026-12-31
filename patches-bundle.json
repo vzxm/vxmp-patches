@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-31T21:28:06",
-  "description": "## 1.0.0 (2026-12-31)\n\n### ✨ New Features\n\n* Add universal allow screenshots patch ([e8cedc5](https://github.com/vzxm/vxmp-patches/commit/e8cedc59e3c392535346c6f491392f4157897052))",
-  "download_url": "https://github.com/vzxm/vxmp-patches/releases/download/v1.0.0/patches-1.0.0.mpp",
+  "created_at": "2026-12-31T21:33:31",
+  "description": "## [1.1.0-dev.1](https://github.com/vzxm/vxmp-patches/compare/v1.0.0...v1.1.0-dev.1) (2026-12-31)\n\n### ✨ New Features\n\n* bypass Alight Motion 5.0.273 PairIP checks and force updater ([7840447](https://github.com/vzxm/vxmp-patches/commit/7840447a52ea74d3ed7879c1aa871a835fbc3da8))",
+  "download_url": "https://github.com/vzxm/vxmp-patches/releases/download/v1.1.0-dev.1/patches-1.1.0-dev.1.mpp",
   "signature_download_url": "",
-  "version": "1.0.0"
+  "version": "1.1.0-dev.1"
 }
