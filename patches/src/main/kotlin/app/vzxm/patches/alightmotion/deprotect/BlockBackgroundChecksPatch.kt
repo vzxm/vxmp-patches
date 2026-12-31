@@ -53,9 +53,5 @@ val blockBackgroundChecksPatch = patch(
                     it.returnType == "Landroidx/work/ListenableWorker\$Result;"
             }.addInstructions(0, "const/4 v0, 0x0\nreturn-object v0")
         }
-
-        mutableClassDefBy("Lcom/pairip/VMRunner\$1;").methods.first {
-            it.name == "run" && it.parameterTypes == emptyList<String>() && it.returnType == "V"
-        }.addInstructions(0, "return-void")
     }
 }
