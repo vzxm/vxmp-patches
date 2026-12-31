@@ -21,6 +21,11 @@ updates:
       # Remove this once a plugin release accepts semantic-release 26.
       - dependency-name: "semantic-release"
         versions: [">=26"]
+      # Held with semantic-release 25 until the release toolchain moves together.
+      - dependency-name: "@semantic-release/exec"
+        versions: [">=8"]
+      - dependency-name: "@semantic-release/git"
+        versions: [">=12"]
 
   - package-ecosystem: gradle
     labels: []
