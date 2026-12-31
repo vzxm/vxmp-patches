@@ -1,3 +1,9 @@
+## [1.1.0-dev.3](https://github.com/vzxm/vxmp-patches/compare/v1.1.0-dev.2...v1.1.0-dev.3) (2026-12-31)
+
+### 🐛 Bug Fixes
+
+* keep PairIP VM invoke runnable alive so encrypted string holders initialize ([7919c03](https://github.com/vzxm/vxmp-patches/commit/7919c03b42327d3ca103bc3acdf6945b826ff377))
+
 ## [1.1.0-dev.2](https://github.com/vzxm/vxmp-patches/compare/v1.1.0-dev.1...v1.1.0-dev.2) (2026-12-31)
 
 ### ✨ New Features
