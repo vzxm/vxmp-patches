@@ -29,7 +29,8 @@ Built from the official Morphe patches template. Not affiliated with the Morphe 
   says so. Merging cuts the first stable release.
 - First real target app: **Alight Motion** (`com.alightcreative.motion`), starting
   small with premium and no forced updates. Reference: anxyis/anxy-patches
-  (GPL-3.0, locked to Alight 5.0.270, broken on newer). After Motion Z/X are
+(GPL-3.0, locked to Alight 5.0.270, broken on newer, crashes in use, and its
+  effects pack crashes too, so do not port that part as-is). After Motion Z/X are
   closed-source mods, feature checklist only. Target the current Alight release
   unless the owner pins a version.
 
