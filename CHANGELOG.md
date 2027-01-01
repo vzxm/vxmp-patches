@@ -1,3 +1,9 @@
+## [1.1.0-dev.4](https://github.com/vzxm/vxmp-patches/compare/v1.1.0-dev.3...v1.1.0-dev.4) (2027-01-01)
+
+### ✨ New Features
+
+* block PairIP deferred VM runnable in Alight Motion 5.0.273 ([4747848](https://github.com/vzxm/vxmp-patches/commit/474784877519297025c978c144f0828721f70a28))
+
 ## [1.1.0-dev.3](https://github.com/vzxm/vxmp-patches/compare/v1.1.0-dev.2...v1.1.0-dev.3) (2026-12-31)
 
 ### 🐛 Bug Fixes

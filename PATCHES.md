@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.1.0-dev.3** (`dev`) · **6 patches** across **1 app** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.1.0-dev.4** (`dev`) · **7 patches** across **1 app** · back to [README](README.md)
 
 ---
 
@@ -11,6 +11,7 @@
 | Patch | Details |
 |---|---|
 | **Block background checks** | Stops PairIP verification dispatched through SDK receivers and workers. |
+| **Block deferred VM checks** | Stops PairIP's delayed verification runnable while keeping startup string restore intact. |
 | **Bypass license check** | Disables PairIP license verification, paywall, error dialogs, and trial shutdown. |
 | **Bypass signature check** | Stops PairIP from rejecting the re-signed APK. |
 | **Disable force update** | Stops the Bending Spoons force-update screen from blocking the app. |
