@@ -3,8 +3,8 @@ package app.vzxm.patches.alightmotion.tools
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.patch.mutableClassDefBy
 import app.morphe.patcher.patch.patch
-import app.vzxm.patches.all.misc.extension.sharedExtensionPatch
 import app.vzxm.patches.alightmotion.shared.ALIGHT_MOTION
+import app.vzxm.patches.all.misc.extension.sharedExtensionPatch
 
 @Suppress("unused")
 val dumpStringHoldersPatch = patch(
@@ -16,9 +16,9 @@ val dumpStringHoldersPatch = patch(
     dependsOn(sharedExtensionPatch)
 
     execute {
-        mutableClassDefBy("Lcom/pairip/application/Application;").methods.first {
-            it.name == "attachBaseContext" &&
-                it.parameterTypes == listOf("Landroid/content/Context;") &&
+        mutableClassDefBy("Lcom/alightcreative/app/motion/activities/main/MainActivity;").methods.first {
+            it.name == "onCreate" &&
+                it.parameterTypes == listOf("Landroid/os/Bundle;") &&
                 it.returnType == "V"
         }.addInstructions(0, "invoke-static {}, Lapp/vzxm/extension/alightmotion/StringDump;->dump()V")
     }
