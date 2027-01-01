@@ -1,3 +1,9 @@
+## [1.1.0-dev.6](https://github.com/vzxm/vxmp-patches/compare/v1.1.0-dev.5...v1.1.0-dev.6) (2027-01-01)
+
+### 🐛 Bug Fixes
+
+* hook string dump into MainActivity instead of PairIP-owned Application ([90245f0](https://github.com/vzxm/vxmp-patches/commit/90245f08659d956e0bc618c1a2a975a92115977f))
+
 ## [1.1.0-dev.5](https://github.com/vzxm/vxmp-patches/compare/v1.1.0-dev.4...v1.1.0-dev.5) (2027-01-01)
 
 ### ✨ New Features
