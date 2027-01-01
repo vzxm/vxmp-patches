@@ -1,3 +1,9 @@
+## [1.1.0-dev.5](https://github.com/vzxm/vxmp-patches/compare/v1.1.0-dev.4...v1.1.0-dev.5) (2027-01-01)
+
+### ✨ New Features
+
+* add temporary string-holder dump tool for Alight Motion recon ([85ffa2f](https://github.com/vzxm/vxmp-patches/commit/85ffa2f9836111d73de36be31fed8181194e1c2e))
+
 ## [1.1.0-dev.4](https://github.com/vzxm/vxmp-patches/compare/v1.1.0-dev.3...v1.1.0-dev.4) (2027-01-01)
 
 ### ✨ New Features

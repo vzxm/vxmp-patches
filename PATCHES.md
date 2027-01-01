@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.1.0-dev.4** (`dev`) · **7 patches** across **1 app** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.1.0-dev.5** (`dev`) · **8 patches** across **1 app** · back to [README](README.md)
 
 ---
 
@@ -16,6 +16,7 @@
 | **Bypass signature check** | Stops PairIP from rejecting the re-signed APK. |
 | **Disable force update** | Stops the Bending Spoons force-update screen from blocking the app. |
 | **Disable startup lock** | Skips the PairIP startup program so the app opens directly. |
+| **Dump string holders (dev tool)** | Temporary recon tool. Logs restored string constants to logcat tag VXMPDUMP. Do not ship. |
 
 ---
 
