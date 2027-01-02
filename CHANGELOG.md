@@ -1,3 +1,9 @@
+## [1.1.0-dev.7](https://github.com/vzxm/vxmp-patches/compare/v1.1.0-dev.6...v1.1.0-dev.7) (2027-01-02)
+
+### 🐛 Bug Fixes
+
+* hook string dump into integrity-unchecked LicenseClient.checkLicense ([d1aa500](https://github.com/vzxm/vxmp-patches/commit/d1aa5007bb38d320ca3317ac5ef207b4be6bc904))
+
 ## [1.1.0-dev.6](https://github.com/vzxm/vxmp-patches/compare/v1.1.0-dev.5...v1.1.0-dev.6) (2027-01-01)
 
 ### 🐛 Bug Fixes
