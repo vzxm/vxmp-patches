@@ -1,3 +1,9 @@
+## [1.1.0-dev.9](https://github.com/vzxm/vxmp-patches/compare/v1.1.0-dev.8...v1.1.0-dev.9) (2027-01-02)
+
+### 🐛 Bug Fixes
+
+* hook string dump into CoreComponentFactory instead of monitored LicenseClient ([7af7b04](https://github.com/vzxm/vxmp-patches/commit/7af7b0443465bf9b24d845b792c2e75f9459b882))
+
 ## [1.1.0-dev.8](https://github.com/vzxm/vxmp-patches/compare/v1.1.0-dev.7...v1.1.0-dev.8) (2027-01-02)
 
 ### ✨ New Features
