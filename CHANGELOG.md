@@ -1,3 +1,9 @@
+## [1.1.0-dev.8](https://github.com/vzxm/vxmp-patches/compare/v1.1.0-dev.7...v1.1.0-dev.8) (2027-01-02)
+
+### ✨ New Features
+
+* add temporary debuggable toggle for Alight Motion heap recon ([3d7dd25](https://github.com/vzxm/vxmp-patches/commit/3d7dd252f36e7f1be5028233e60e302d5b7068d5))
+
 ## [1.1.0-dev.7](https://github.com/vzxm/vxmp-patches/compare/v1.1.0-dev.6...v1.1.0-dev.7) (2027-01-02)
 
 ### 🐛 Bug Fixes

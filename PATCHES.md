@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.1.0-dev.7** (`dev`) · **8 patches** across **1 app** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.1.0-dev.8** (`dev`) · **9 patches** across **1 app** · back to [README](README.md)
 
 ---
 
@@ -17,6 +17,7 @@
 | **Disable force update** | Stops the Bending Spoons force-update screen from blocking the app. |
 | **Disable startup lock** | Skips the PairIP startup program so the app opens directly. |
 | **Dump string holders (dev tool)** | Temporary recon tool. Logs restored string constants to logcat tag VXMPDUMP. Do not ship. |
+| **Make debuggable (dev tool)** | Temporary. Sets android:debuggable so adb can heap-dump. Do not ship. |
 
 ---
 
